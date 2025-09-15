@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Course Enrollment Form</title>
+    <style>
+        form {
+            background-color: white;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            margin: auto auto auto auto;
+        }
+        input[required], select[required], textarea[required] {
+            border: 2px solid rgb(114, 28, 28);
+        }
+    </style>
+    
+</head>
+<body >
+    <form action="#" method="post" >
+        <h1>Course Enrollment Form</h1><BR>
+        <label for="studentName">Student Name:</label>
+        <input type="text" id="studentName" name="studentName" required><br><br>
+
+        <label for="rollNumber">Roll Number:</label>
+        <input type="text" id="rollNumber" name="rollNumber" required><br><br>
+
+        Course Selection:<br>
+        <input type="checkbox" id="course1" name="courses" value="PYTHON">
+        <label for="course1">PYTHON</label><br>
+        <input type="checkbox" id="course2" name="courses" value="JAVA">
+        <label for="course2">JAVA</label><br>
+        <input type="checkbox" id="course3" name="courses" value="DSA">
+        <label for="course3">DSA</label><br>
+        <input type="checkbox" id="course4" name="courses" value="DEVOPS">
+        <label for="course4">DEVOPS</label><br><br>
+
+        Mode of Study:<br>
+        <input type="radio" id="online" name="mode" value="Online" required>
+        <label for="online">Online</label>
+        <input type="radio" id="offline" name="mode" value="Offline">
+        <label for="offline">Offline</label><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <input type="submit" value="Submit">
